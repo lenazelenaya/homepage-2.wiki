@@ -7,4 +7,4 @@ It has info about his personal life, career, experience, likes/dislikes.
 Many thanks to BSA with their lections, work and informations for us, thirsty for knowledge 👍 👍 👍 
 
 ***
-Well, without further ado, Résumé was what I wanted.
+Well, without further ado, **Résumé** was what I wanted.
